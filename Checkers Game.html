@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkers Game</title>
+  <link rel="stylesheet" href="Checkerstyle.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>Checkers</h1>
+      <div class="controls">
+        <button id="resetBtn" aria-label="Reset Game">Reset</button>
+      </div>
+    </header>
+
+    <section class="statusbar">
+      <div id="turnInfo" role="status" aria-live="polite">Turn: Red</div>
+      <div id="hintInfo" class="hint"></div>
+    </section>
+
+    <div id="board" class="board" aria-label="Checkers Board" role="grid"></div>
+
+    <footer class="legend">
+      <p>
+        <strong>Rules:</strong> Red moves first. Captures are required. Multiple jumps allowed.
+        Reach the opposite end to become a King (crowned).
+      </p>
+    </footer>
+  </main>
+
+  <script src="Checkerscript.js"></script>
+</body>
+</html>
